@@ -393,15 +393,18 @@ For issues or questions about this repository, please refer to the paper or cont
 
 ## Citation
 
-The first citation will be updated after publication. The second citation is our conference version.
+Please cite our journal version or conference version (or maybe both - THANK YOU!) if you find our work or this repository useful.
 
 ```bibtex
-@article{hua2026chaosformer,
-  author  = {Peichun Hua and Yue Zheng},
-  title   = {ChaosFormer: Hardware-Bound Edge Transformer Model Obfuscation for Intellectual Property Protection},
-  journal = {ACM Transactions on Design Automation of Electronic Systems},
-  year    = {2026},
-  note    = {To appear}
+@article{hua2027chaosformer,
+  author    = {Peichun Hua and Yue Zheng},
+  title     = {ChaosFormer: Hardware-Bound Edge Transformer Model Obfuscation for Intellectual Property Protection},
+  journal   = {ACM Transactions on Design Automation of Electronic Systems},
+  year      = {2027},
+  publisher = {Association for Computing Machinery (ACM)},
+  issn      = {1557-7309},
+  url       = {https://doi.org/10.1145/3872970},
+  doi       = {10.1145/3872970}
 }
 
 @inproceedings{hua2025securing,
